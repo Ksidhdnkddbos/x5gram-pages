@@ -1,0 +1,1 @@
+(()=>{const target=document.getElementById('identity-icon');document.querySelectorAll('[data-icon-set]').forEach(button=>button.addEventListener('click',()=>{target.dataset.icon=button.dataset.iconSet;document.querySelectorAll('[data-icon-set]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))}));})();
