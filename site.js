@@ -1,0 +1,6 @@
+
+(()=>{const d=document.documentElement;let q=new URLSearchParams(location.search).get('lang');let saved='';try{saved=localStorage.getItem('x5_language')||''}catch(e){}let lang=['ar','en'].includes(q)?q:['ar','en'].includes(saved)?saved:/^ar/i.test(navigator.language)?'ar':'en';
+function language(l){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-set-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.setLang===l)));document.querySelectorAll('[data-label-en]').forEach(el=>el.setAttribute('aria-label',el.dataset['label'+(l==='ar'?'Ar':'En')]));document.title=d.dataset[l==='ar'?'titleAr':'titleEn'];try{localStorage.setItem('x5_language',l)}catch(e){}}
+document.querySelectorAll('[data-set-lang]').forEach(b=>b.addEventListener('click',()=>language(b.dataset.setLang)));language(lang);
+const select=document.getElementById('theme');let pref='system';try{pref=localStorage.getItem('x5_theme')||'system'}catch(e){}if(!['system','light','dark'].includes(pref))pref='system';select.value=pref;const media=matchMedia('(prefers-color-scheme: dark)');function theme(){d.dataset.theme=select.value==='system'?(media.matches?'dark':'light'):select.value;try{localStorage.setItem('x5_theme',select.value)}catch(e){}}select.addEventListener('change',theme);if(media.addEventListener)media.addEventListener('change',theme);theme();
+})();
