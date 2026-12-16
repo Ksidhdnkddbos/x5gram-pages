@@ -275,7 +275,7 @@
   @media (max-width: 680px) { .vm-stage { width: 100%; } }
 
   /* iOS chat visual (fixed light illustration, like a screenshot) */
-  .ios-demo { --io-ink: #1c1a1b; --io-mute: #8a8486; display: grid; gap: 10px; padding: 12px; border-radius: 20px;
+  .ios-demo { direction: ltr; --io-ink: #1c1a1b; --io-mute: #8a8486; display: grid; gap: 10px; padding: 12px; border-radius: 20px;
     background:
       radial-gradient(circle at 18% 30%, rgba(255,255,255,.18) 0 2px, transparent 3px) 0 0 / 34px 34px,
       radial-gradient(circle at 70% 70%, rgba(120,60,90,.10) 0 1.5px, transparent 2.5px) 0 0 / 26px 26px,
@@ -494,10 +494,7 @@ body.ar{font-family:Tahoma,Arial,sans-serif}body.ar h1,body.ar h2,body.ar h3{fon
 <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>
 <span data-l="en">Download</span><span data-l="ar">التحميل</span>
 </a>
-<a class="btn btn-ghost" href="about.html" rel="noopener" target="_blank">
-<svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"></path></svg>
-<span data-l="en">Source code</span><span data-l="ar">الكود المصدري</span>
-</a>
+
 </div>
 <ul class="facts">
 <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg><span data-l="en">Free</span><span data-l="ar">مجاني</span></li>
@@ -616,7 +613,7 @@ body.ar{font-family:Tahoma,Arial,sans-serif}body.ar h1,body.ar h2,body.ar h3{fon
 <div aria-hidden="true" class="ios-demo">
 <div class="io-row io-top">
 <span class="glass io-back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg><b>10</b></span>
-<span class="glass io-title"><b>unn::ars ✘</b><small><span data-l="en">online</span><span data-l="ar">متصل الآن</span></small></span>
+<span class="glass io-title"><b>- Karar</b><small><span data-l="en">online</span><span data-l="ar">متصل الآن</span></small></span>
 <span class="io-ava"><svg fill="none" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg"> <rect fill="url(#cgAvaGrad)" height="620" rx="310" width="620" x="10" y="10"></rect> <rect height="620" rx="310" stroke="none" width="620" x="10" y="10"></rect> <path d="M383.323 127.493C386.815 134.41 384.44 142.785 377.801 146.963C373.574 149.623 369.834 152.233 366.529 154.789C405.644 156.688 451.546 172.465 475.197 246.991C393.397 254.55 361.271 217.003 344.844 181.58C343.745 184.75 343.19 187.771 343.002 190.632C342.13 203.923 348.677 218.798 360.499 236.478C365.873 244.516 371.896 252.518 378.143 260.817L379.523 262.651C386.133 271.438 392.978 280.61 398.766 289.741C402.809 296.118 406.721 303.047 409.709 310.361C450.216 318.1 480.781 352.949 480.781 394.77C480.781 442.272 441.345 480.781 392.697 480.781C344.049 480.781 304.613 442.272 304.613 394.77C304.613 353.111 334.942 318.37 375.215 310.452C374.326 308.925 373.365 307.348 372.333 305.719C367.287 297.76 361.155 289.512 354.468 280.622L352.991 278.661C346.854 270.51 340.335 261.85 334.467 253.074C322.838 235.682 311.869 215.189 311.837 193.102C301.707 204.276 292.418 216.728 284.179 229.828C266.513 257.916 254.87 287.06 250.081 309.663C266.62 312.019 281.668 318.863 293.887 328.889C294.088 329.054 294.127 329.346 293.979 329.56C281.067 348.161 273.524 370.605 273.524 394.77C273.524 418.934 281.067 441.378 293.979 459.979C294.127 460.193 294.088 460.485 293.887 460.65C278.575 473.214 258.819 480.781 237.254 480.781C188.607 480.781 149.17 442.272 149.17 394.77C149.17 353.631 178.747 319.238 218.27 310.761C223.03 282.071 237.237 246.456 257.688 213.941C282.73 174.126 319.229 135.606 364.144 119.913C371.58 117.315 379.83 120.575 383.323 127.493Z" fill="white"></path> <defs> <lineargradient gradientUnits="userSpaceOnUse" id="cgAvaGrad" x1="640" x2="0" y1="0" y2="640"> <stop offset="0.09375" stop-color="#E64C7F"></stop> <stop offset="0.447917" stop-color="#872847"></stop> <stop offset="0.833333" stop-color="#3F0D1B"></stop> </lineargradient> </defs> </svg></span>
 </div>
 <div class="io-row">
@@ -854,18 +851,18 @@ body.ar{font-family:Tahoma,Arial,sans-serif}body.ar h1,body.ar h2,body.ar h3{fon
 <p><span data-l="en">Use your existing Telegram account. X5Gram download destinations have not been confirmed yet.</span><span data-l="ar">سجّل الدخول بحساب تيليجرام الحالي. هذه معاينة موقع ولم تُعتمد وجهات تحميل X5Gram بعد.</span></p>
 </div>
 <div class="dl">
-<a class="route main" href="https://t.me/ArasGram1" rel="noopener" target="_blank">
+<a class="route main" href="https://t.me/XFiveGram" rel="noopener" target="_blank">
 <span class="ri2"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M3.29 21.15c12.88-5.6 21.45-9.31 25.76-11.11 12.26-5.12 14.83-6 16.49-6.04 0.37 0 1.18 0.07 1.73 0.52 0.44 0.36 0.55 0.84 0.63 1.21 0.07 0.37 0.14 1.14 0.07 1.73-0.66 7-3.53 23.96-5 31.76-0.63 3.32-1.85 4.42-3.02 4.53-2.58 0.22-4.53-1.7-7-3.31-3.9-2.54-6.07-4.12-9.86-6.63-4.38-2.87-1.55-4.45 0.96-7.03C24.7 26.12 36 15.81 36.23 14.9c0.04-0.1 0.04-0.55-0.22-0.77-0.26-0.22-0.63-0.15-0.92-0.07-0.4 0.07-6.6 4.2-18.63 12.33-1.76 1.21-3.35 1.8-4.78 1.77-1.58-0.04-4.6-0.89-6.88-1.62-2.76-0.89-4.97-1.37-4.79-2.91C0.12 22.8 1.23 22 3.3 21.15Z" fill="currentColor" fill-rule="evenodd" stroke="none"></path></svg></span>
 <h3><span data-l="en">APK in Telegram</span><span data-l="ar">APK عبر تيليجرام</span></h3>
 <p><span data-l="en">Follow the X5Gram updates channel for release announcements.</span><span data-l="ar">تابع قناة تحديثات X5Gram لإعلانات الإصدارات.</span></p>
-<span class="handle">@ArasGram1</span>
+<span class="handle">@XFiveGram</span>
 <span class="go"><span data-l="en">Ask the developer</span><span data-l="ar">اسأل المطوّر</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></svg></span>
 </a>
-<a class="route" href="https://t.me/ArasGram1" rel="noopener" target="_blank">
+<a class="route" href="https://t.me/XFiveGram" rel="noopener" target="_blank">
 <span class="ri2"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"></path></svg></span>
 <h3>GitHub Releases</h3>
-<p><span data-l="en">Release announcements are published on @ArasGram1.</span><span data-l="ar">إعلانات الإصدارات تُنشر على قناة ‎@ArasGram1.</span></p>
-<span class="handle">@ArasGram1</span>
+<p><span data-l="en">Release announcements are published on @XFiveGram.</span><span data-l="ar">إعلانات الإصدارات تُنشر على قناة ‎@XFiveGram.</span></p>
+<span class="handle">@XFiveGram</span>
 <span class="go"><span data-l="en">Release information</span><span data-l="ar">معلومات الإصدارات</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></svg></span>
 </a>
 <a class="route" href="about.html" rel="noopener" target="_blank">
@@ -898,9 +895,9 @@ body.ar{font-family:Tahoma,Arial,sans-serif}body.ar h1,body.ar h2,body.ar h3{fon
 <p><span data-l="en">Follow updates, ask questions or report a bug.</span><span data-l="ar">اسأل عن المستجدات أو أرسل اقتراحًا أو بلاغ مشكلة.</span></p>
 </div>
 <div class="community">
-<a class="comm" href="https://t.me/ArasGram1" rel="noopener" target="_blank">
+<a class="comm" href="https://t.me/XFiveGram" rel="noopener" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M3.29 21.15c12.88-5.6 21.45-9.31 25.76-11.11 12.26-5.12 14.83-6 16.49-6.04 0.37 0 1.18 0.07 1.73 0.52 0.44 0.36 0.55 0.84 0.63 1.21 0.07 0.37 0.14 1.14 0.07 1.73-0.66 7-3.53 23.96-5 31.76-0.63 3.32-1.85 4.42-3.02 4.53-2.58 0.22-4.53-1.7-7-3.31-3.9-2.54-6.07-4.12-9.86-6.63-4.38-2.87-1.55-4.45 0.96-7.03C24.7 26.12 36 15.81 36.23 14.9c0.04-0.1 0.04-0.55-0.22-0.77-0.26-0.22-0.63-0.15-0.92-0.07-0.4 0.07-6.6 4.2-18.63 12.33-1.76 1.21-3.35 1.8-4.78 1.77-1.58-0.04-4.6-0.89-6.88-1.62-2.76-0.89-4.97-1.37-4.79-2.91C0.12 22.8 1.23 22 3.3 21.15Z" fill="currentColor" fill-rule="evenodd" stroke="none"></path></svg>
-<span><b><span data-l="en">Updates</span><span data-l="ar">التحديثات</span></b><small>@ArasGram1 · <span data-l="en">Updates</span><span data-l="ar">التحديثات</span></small></span>
+<span><b><span data-l="en">Updates</span><span data-l="ar">التحديثات</span></b><small>@XFiveGram · <span data-l="en">Updates</span><span data-l="ar">التحديثات</span></small></span>
 </a>
 <a class="comm" href="https://t.me/InaRaS5" rel="noopener" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.89 17.17C6.64 15.4 4 13.34 4 9.76 4 5.8 8.4 3 12 6.8l1.6 1.63c0.23 0.24 0.61 0.24 0.85 0 0.23-0.24 0.23-0.63 0-0.87L12.9 6C16.3 3.47 20 6.13 20 9.76c0 3.58-2.64 5.65-4.88 7.4l-0.69 0.55C13.6 18.37 12.8 19 12 19c-0.8 0-1.6-0.63-2.43-1.3l-0.68-0.53Z" fill="currentColor" stroke="none"></path></svg>
